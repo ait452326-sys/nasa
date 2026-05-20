@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA  - Explore the Universe</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="nasa-navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <!-- Using an official NASA SVG lookalike or text -->
+                <a href="#">NASA</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active">Missions</a>
+                <a href="#">Humans In Space</a>
+                <a href="#">Earth & Climate</a>
+                <a href="#">The Solar System</a>
+                <a href="#">NASA+ Video</a>
+            </nav>
+            <div class="nav-actions">
+                <input type="text" placeholder="Search NASA..." id="search-bar">
+                <button id="theme-toggle">✨ Mode</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Featured Banner Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Active Mission</span>
+            <h1>Artemis: To The Moon and Beyond</h1>
+            <p>NASA is exploring the lunar surface to prepare for humanity's next giant leap: sending the first astronauts to Mars.</p>
+            <a href="#" class="cta-btn">Read the Latest News</a>
+        </div>
+    </section>
+
+    <!-- Main Content / News Grid Section -->
+    <main class="content-container">
+        <h2 class="section-title">Latest From NASA</h2>
+        <div class="news-grid" id="news-grid">
+            <!-- JavaScript will dynamically inject cards here, but here is a fallback structure -->
+            <div class="news-card">
+                <div class="card-img" style="background-image: url('https://images-assets.nasa.gov/image/PIA25662/PIA25662~thumb.jpg');"></div>
+                <div class="card-body">
+                    <span class="card-tag">3 Min Read</span>
+                    <h3>Hubble Sights Galaxy in Transition</h3>
+                    <p>The space telescope captures an evolutionary bridge between spiral and elliptical galaxies.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="nasa-footer">
+        <p>&copy; 2026 National Aeronautics and Space Administration Clone. For educational purposes.</p>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+</html>
